@@ -29,6 +29,9 @@
 * ``:GetChildren()``
 * ``:GetDescendants()``
 * ``:GetFullName()``
+* ``:FindFirstChild(string Name)``
+* ``:FindFirstIndex(number Index)``
+* ``:FindFirstObject(Drawing Object)``
 * ``:TweenTransparency([Callback - Optional], TweenInfo, number EndTransparency)``
 * ``:TweenColor([Callback - Optional], TweenInfo, Color3 EndColor)``
 * ``:TweenSize([Callback - Optional], TweenInfo, Vector2 EndSize)``
