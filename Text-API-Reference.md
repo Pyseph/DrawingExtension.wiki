@@ -1,5 +1,5 @@
 
-## Supported events
+## Supported extended events
 * ``MouseButton1Down``
 * ``MouseButton1Up``
 * ``MouseButton2Down``
@@ -24,7 +24,7 @@
 * ``TopEdge``
 * ``BottomEdge``
 
-## Supported methods
+## Supported extended methods
 
 * ``:GetChildren()``
 * ``:GetDescendants()``
