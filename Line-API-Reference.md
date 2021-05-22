@@ -1,8 +1,8 @@
 
-## Supported events
+## Supported extended events
 None
 
-## Supported properties
+## Supported extended properties
 
 * ``Parent``
 * ``Name``
@@ -10,7 +10,7 @@ None
 * ``AbsoluteFrom``
 * ``AbsoluteTo``
 
-## Supported methods
+## Supported extended methods
 
 * ``:GetChildren()``
 * ``:GetDescendants()``
